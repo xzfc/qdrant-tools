@@ -1,0 +1,5 @@
+{
+  "name": "qdrant-tools",
+  "owner": { "name": "xzfc" },
+  "plugins": [{ "name": "qdrant-tools", "source": "./" }]
+}
